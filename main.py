@@ -3,9 +3,9 @@ from unicodedata import name
 
 root=Tk()
 root.title("Login App")
-root.geometry("400x400")
+root.geometry("400x500")
 
-frame=Frame(master=root, height=300, width=360, bg="#eac9fc")
+frame=Frame(master=root, height=200, width=360, bg="#eac9fc")
 
 lbl1 = Label(frame, text="Full Name", bg="#DCA4FF", fg='white', width=12)
 lbl2 = Label(frame, text="Email", bg="#DCA4FF", fg='white', width=12)
@@ -15,7 +15,7 @@ email_entry = Entry(frame)
 pass_entry = Entry(frame, show="**")
 def display():
     name = name_entry.get()
-    greet = "Hey "+name
+    greet = "\n\nHey, there !"+name
     message = "\nCongratulations for your new account!"
     textbox.insert(END, greet)
     textbox.insert(END, message)
